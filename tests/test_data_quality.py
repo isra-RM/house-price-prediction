@@ -1,5 +1,3 @@
-
-import sys
 from pathlib import Path
 
 import pandas as pd
@@ -15,7 +13,7 @@ from great_expectations.validator.validator import Validator
 # Project configuration
 # ==================================================
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 DATASETS = [
     ROOT / "data/raw/train.csv",

@@ -7,7 +7,7 @@ import pandas as pd
 import pytest
 
 # Add project root to sys.path
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 from src.inference_pipeline.inference import predict
 
