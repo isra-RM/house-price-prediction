@@ -1,0 +1,33 @@
+
+services:
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+
+    container_name: housing-backend
+
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    container_name: housing-frontend
+
+    ports:
+      - "8501:8501"
+
+    environment:
+      API_URL: http://backend:8000
+
+    depends_on:
+      - backend
+
+networks:
+  default:
+    name: houseprice-network
+    driver: bridge

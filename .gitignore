@@ -1,0 +1,58 @@
+# ==========================================
+# Python-generated files
+# ==========================================
+__pycache__/
+*.py[oc]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+.env/
+*.env
+
+# ==========================================
+# Project-specific ignores
+# ==========================================
+
+# Datasets (raw)
+data/raw
+data/processed/cleaning_eval.csv
+data/processed/cleaning_train.csv
+data/processed/feature_engineered_eval.csv
+data/processed/feature_engineered_train.csv
+
+# MLflow experiment tracking
+mlruns/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter runtime files
+.jupyter/
+*.nbconvert.ipynb
+
+# Logs
+logs/
+*.log
+
+# Cache & temp
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.tar
+*.lock.json
